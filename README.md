@@ -36,10 +36,12 @@ Para configurar o ambiente de banco de dados e rodar os testes:
 - [x] Testes de inserção e consulta
 
 ### Fase 2: Backend (Próxima Etapa)
-- [ ] Setup do servidor
-- [ ] API de Autenticação (Login)
-- [ ] Endpoints para lançamento de notas (Professor)
-- [ ] Endpoints para consulta de notas (Aluno)
+- [x] Setup do Servidor Express
+- [x] Implementação de Autenticação (JWT + Bcrypt)
+- [x] Rotas de Autenticação (Login)
+- [x] Rotas de Matérias (Listar)
+- [x] Rotas de Notas (Professor: Lançar/Editar)
+- [x] Rotas de Notas (Aluno: Consultar)
 
 ### Fase 3: Frontend
 - [ ] Interface de Login
